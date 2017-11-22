@@ -10,5 +10,5 @@ Welcome to the mvp wiki!
 2.在app的build.gradle中添加  
 
  dependencies {
-        compile 'com.github.User:Repo:Version'
+        compile 'com.github.yuanmingsun:mvp:0.1'
    }
